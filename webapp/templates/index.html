@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Krishi Insights</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f8f1;
+            color: #263b2b;
+        }
+
+        header {
+            background: #216b3a;
+            color: white;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .container {
+            text-align: center;
+            padding: 65px 20px;
+        }
+
+        h2 {
+            color: #216b3a;
+        }
+
+        .description {
+            max-width: 650px;
+            margin: 20px auto;
+            line-height: 1.7;
+        }
+
+        .button {
+            display: inline-block;
+            background: #216b3a;
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+         .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1b5e20;
+    padding: 18px 40px;
+    color: white;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+.nav-links a:hover {
+    color: #c8e6c9;
+}
+.project-info {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.project-info h2 {
+    color: #1b5e20;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.feature-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+    </style>
+</head>
+
+<body>
+    <nav class="navbar">
+    <div class="logo">KRISHI INSIGHTS</div>
+
+    <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/markets">Market Data</a>
+        <a href="/about">About Project</a>
+    </div>
+   </nav>
+
+    <header>
+        <h1>KRISHI INSIGHTS</h1>
+        <p>Karnataka Farmer Market Intelligence</p>
+    </header>
+
+    <div class="container">
+        <h2>Welcome to Krishi Insights</h2>
+          <section class="project-info">
+    <h2>Empowering Agriculture Through Data</h2>
+
+    <p>
+        Krishi Insights helps users explore agricultural
+        market prices across Karnataka through data analytics
+        and interactive visualizations.
+    </p>
+
+    <div class="features">
+        <div class="feature-card">
+            <h3>Market Analysis</h3>
+            <p>Explore commodity prices across different markets.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>District Comparison</h3>
+            <p>Compare agricultural market information by district.</p>
+        </div>
+
+        <div class="feature-card">
+            <h3>Data Visualization</h3>
+            <p>Understand market information through interactive charts.</p>
+        </div>
+    </div>
+</section>
+        <p class="description">
+            Explore agricultural market prices across Karnataka.
+            Compare commodities, understand market differences
+            and access useful market information to support
+            better agricultural decisions.
+        </p>
+
+        <a href="/markets" class="button">Explore Market Data</a>
+    </div>
+
+</body>
+</html>
