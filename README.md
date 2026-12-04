@@ -89,3 +89,21 @@ Open in browser:
 Roshan
 
 BCA Graduate | Data Analytics Project
+## 📸 Project Screenshots
+
+### Krishi Insights Web Application
+![Krishi Insights Home](screenshots/krishi_insights_home.png)
+
+### Tableau Dashboard
+![Tableau Commodity Analysis](screenshots/commodity_analysis.png)
+
+### Power BI Dashboards
+
+#### Market Overview
+![Power BI Market Overview](screenshots/powerbi_market_overview.png)
+
+#### Commodity Analysis
+![Power BI Commodity Analysis](screenshots/powerbi_commodity_analysis.png)
+
+#### Market Comparison
+![Power BI Market Comparison](screenshots/powerbi_market_comparison.png)
